@@ -1,0 +1,6 @@
+@TaskMaster.DataAccess_HostAddress = http://localhost:5204
+
+GET {{TaskMaster.DataAccess_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

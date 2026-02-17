@@ -1,0 +1,6 @@
+@TaskMaster.Contracts_HostAddress = http://localhost:5251
+
+GET {{TaskMaster.Contracts_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
